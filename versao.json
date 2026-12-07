@@ -1,7 +1,7 @@
 {
-  "versao": "0.53.0",
-  "url": "https://github.com/waarreno/docelo-atualizacoes/releases/download/v0.53.0/Setup_Docelo.exe",
-  "sha256": "e24196f7a094ead81158d0b8cd855199fbab488c590d1e47f8f634a79e2f16c3",
-  "notas": "- **Cartões corrigidos (PDF)** (Leitura dos cartões): todos os cartões lidos num PDF, com a correção sobre a imagem de cada um — marcada em verde (correta) ou vermelho (incorreta), gabarito em verde tracejado nos erros e em branco, sinal de certo/errado por questão e quadro com aluno, acertos e nota.",
-  "assinatura": "99828050168fe7358755601e8163796a36465b2d6581991f6e933b0a270c046d84efe45d5c7fc8e8e9da4c930a35e2225a7927edb317ed550400ee2d2a837108"
+  "versao": "0.53.1",
+  "url": "https://github.com/waarreno/docelo-atualizacoes/releases/download/v0.53.1/Setup_Docelo.exe",
+  "sha256": "03e7ae082f00d97f6b2e195c904dd42d77e922c039f35b7842ee5b6be41b9a59",
+  "notas": "- **Leitura dos cartões**: corrigida a leitura de fotos em que um trecho do cartão aparece deslocado em até meia linha (dobra do papel ou fusão de imagens feita pela câmera do celular). O ajuste de posição passou a acompanhar cada coluna de cima a baixo, sem confundir uma linha com a vizinha; vale para cartões de 1 a 90 questões. Cartões já lidos precisam ser lidos de novo.",
+  "assinatura": "ce14fcdd06252cd6657a69e765180f6b8f34e419e5098d7014757e3d5e6befc5b6f025f90f0426acb23b0bbe53e39317271162ae51d8c718aa161f3c9cddac0e"
 }
